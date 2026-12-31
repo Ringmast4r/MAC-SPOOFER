@@ -1,19 +1,14 @@
+![MAC // Spoofer](docs/visuals/hero.webp)
+
 <div align="center">
 
-<img width="100%" alt="MAC SPOOFER" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1F855F&height=220&section=header&text=MAC%20SPOOFER&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Windows%20desktop%20%7C%2058%2C972%20OUI%20blocks%20%7C%20Sin%20City&descSize=16&descAlignY=58"/>
-
 `Windows` [`Python`](https://www.python.org/) [`pywebview`](https://pywebview.flowrl.com/) `Offline OUI` — Native address control with a Sin City desktop, exact vendor prefixes, observed driver outcomes and recovery records.
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=1F855F&center=true&vCenter=true&multiline=true&repeat=true&width=950&height=90&lines=MAC+%2F%2F+Spoofer+1.7.0%3B58%2C972+offline+address+blocks%3BYour+adapter.+Your+address.)](https://git.io/typing-svg)
 
 <img src="assets/nw-globe-1024.png" width="70" alt="Net Works globe"/>
 
 ![Desktop perspective](docs/assets/desktop-perspective.png)
 
-<br>
-
-[![Project](https://img.shields.io/badge/Project-MAC--SPOOFER-1F855F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ringmast4r/MAC-SPOOFER)
-[![Format](https://img.shields.io/badge/Format-Python-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ringmast4r/MAC-SPOOFER/tree/main)
+![Windows](https://img.shields.io/badge/Windows-1F855F?style=for-the-badge&labelColor=101722) ![Python](https://img.shields.io/badge/Python-1F855F?style=for-the-badge&labelColor=101722) ![WebView2](https://img.shields.io/badge/WebView2-1F855F?style=for-the-badge&labelColor=101722) ![Offline](https://img.shields.io/badge/Offline-1F855F?style=for-the-badge&labelColor=101722)
 
 [![Stars](https://img.shields.io/github/stars/Ringmast4r/MAC-SPOOFER?style=flat-square&color=1F855F)](https://github.com/Ringmast4r/MAC-SPOOFER/stargazers)
 [![Forks](https://img.shields.io/github/forks/Ringmast4r/MAC-SPOOFER?style=flat-square&color=1F855F)](https://github.com/Ringmast4r/MAC-SPOOFER/network/members)
@@ -22,7 +17,7 @@
 
 </div>
 
-## `> cat project.txt`
+## `> what_is_this`
 
 MAC // Spoofer 1.7.0 rebuilds the Windows desktop as a one-file native app using the operating system's WebView2 runtime. It replaces Tkinter with the Net Works Sin City house style: light by default, remembered dark mode, a black rail and blood-red controls. Original 1.5 source and documentation remain in `legacy/`.
 
@@ -33,6 +28,14 @@ MAC // Spoofer 1.7.0 rebuilds the Windows desktop as a one-file native app using
 - **Selection guidance:** private versus exact-prefix recommendations, local adapter collision checks, and corroborating Huginn-Muninn labels without attributing local addresses to manufacturers.
 - **Fingerprint lab:** 388,354 cleaned Option 55 sequences and 1,374 association rules, offline device-reference browsing, preserved source conditions and weights, and explanations of identity signals a MAC change leaves untouched.
 - **Desktop lifecycle:** user-selected **Blade / Sin City 14** shortcut and tray, the Net Works globe inside the app, one instance, close to tray, Open and Exit, three shortcuts, activity and JSON export.
+
+## `> screens`
+
+This offline preview moves between settings, the light and dark themes, and the activity log. It uses an empty adapter list with no hardware attached.
+
+![MAC // Spoofer · interface](docs/visuals/walkthrough.webp)
+
+<p align="center"><img width="32%" alt="Adapter desk" src="docs/visuals/tile-1.webp"> <img width="32%" alt="Offline catalog" src="docs/visuals/tile-2.webp"> <img width="32%" alt="Activity log" src="docs/visuals/tile-3.webp"></p>
 
 ## `> open windows.exe`
 
@@ -120,4 +123,12 @@ See [verification](docs/VERIFICATION.md). No physical MAC changes were performed
 
 [License and original use terms](LICENSE). Existing repository visibility and history are preserved.
 
-<img width="100%" alt="MAC Spoofer footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:1F855F,100:000000&height=110&section=footer"/>
+## `> architecture`
+
+The desktop places its HTML interface inside a native Windows WebView2 window. The Python host keeps the adapter inventory, local reference tables and the activity log separate. The screenshots below document the desktop and its settings.
+
+## `> related_projects`
+
+[WebView2](https://developer.microsoft.com/microsoft-edge/webview2/) · [pywebview](https://pywebview.flowrl.com/)
+
+![MAC // Spoofer](docs/visuals/foot.webp)
